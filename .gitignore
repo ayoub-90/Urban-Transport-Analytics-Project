@@ -1,0 +1,9 @@
+# Ignorer tout le contenu du dossier raw
+data/raw/*
+
+# Sauf les fichiers de documentation/guide
+!data/raw/*.md
+
+# Ignorer également les fichiers temporaires Python et les checkpoints
+__pycache__/
+.ipynb_checkpoints/
