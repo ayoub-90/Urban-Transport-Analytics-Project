@@ -1,4 +1,4 @@
-Calendar_Year,Calendar_Month,route,Average_Daily_Ridership,city
+Calendar_Year,Calendar_Month,route,ridership,city
 2019,8,59,3811,Philadelphia
 2019,8,60,8550,Philadelphia
 2019,8,61,3563,Philadelphia
