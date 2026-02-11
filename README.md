@@ -371,9 +371,9 @@ This project is licensed under the MIT License - see the [LICENSE]() file for de
 
 For questions, suggestions, or collaboration opportunities:
 
-* 📧 Email: contact@urbananalytics.example.com
-* 💼 LinkedIn: [Your Profile]
-* 🌐 Portfolio: [Your Website]
+* 📧 Email: elharemayoub1@gmail.com
+* 💼 LinkedIn: Ayoub elharem
+* 🌐 Portfolio: https://www.elharem-ayoub.site/
 
 ---
 
@@ -394,16 +394,6 @@ For questions, suggestions, or collaboration opportunities:
 * [ ]  **Expanded Coverage**: Add MTA (New York), BART (San Francisco), WMATA (Washington DC)
 * [ ]  **Weather Impact Analysis**: Correlation between weather events and ridership
 * [ ]  **Cost-Benefit Analysis**: ROI calculations for infrastructure investments
-
----
-
-## 📞 Support
-
-Need help? Check these resources:
-
-* 📖 [Technical Documentation](https://briefanalyse.atlassian.net/wiki/external/MDdlZmY0NzY3NjFlNDNmZmJhYjNlOWYwNjI1MTNkYjA)
-* 🎫 [Report an Issue](https://briefanalyse.atlassian.net/jira/software/projects/KAN/boards/1)
-* 💬 [Discussion Forum](https://github.com/yourusername/Urban-Transport-Analytics-Project/discussions)
 
 ---
 
